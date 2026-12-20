@@ -7,9 +7,15 @@ workflows:
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'homebrew/actions@main'
+        - 'raviqqe/muffy@v0.5.12'
         - 'streetsidesoftware/cspell-action@v10.0.0'
         - 'swatinem/rust-cache@v2.9.3'
 dependencies:
+    'actions/cache@v6.1.0':
+        ref: 'v6.1.0'
+        commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
+        owner_id: 44036562
+        repo_id: 215566462
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -20,6 +26,13 @@ dependencies:
         commit: 'sha1-61b401267256bb9c047d6d1481b176d5772a0ba7'
         owner_id: 1503512
         repo_id: 202511568
+    'raviqqe/muffy@v0.5.12':
+        ref: 'v0.5.12'
+        commit: 'sha1-fd5d831655a595eeae114a9178e8f04af4bd286a'
+        owner_id: 9584358
+        repo_id: 972941557
+        uses:
+            - 'actions/cache@v6.1.0'
     'streetsidesoftware/cspell-action@v10.0.0':
         ref: 'v10.0.0'
         commit: 'sha1-8b9cb07fd664a567beafb195df6be8dd0e0aa510'
